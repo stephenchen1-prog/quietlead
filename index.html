@@ -43,6 +43,7 @@ section{padding:76px 0}.soft{background:var(--soft)}.section-head{max-width:720p
 .split{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:#fff;border:1px solid var(--line);padding:26px}.panel h3{font-size:1.2rem;margin-bottom:12px}.panel ul{margin:0;padding-left:19px}.panel li{margin:7px 0;color:#475569}.panel.bad{border-top:3px solid #b45309}.panel.good{border-top:3px solid var(--gold)}
 .buy-wrap{display:grid;grid-template-columns:1fr .9fr;gap:34px;align-items:start}.buy-copy h2{font-size:2.2rem;margin-bottom:12px}.buy-copy p{color:#475569}.buy-box{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);padding:26px;box-shadow:0 18px 45px rgba(16,36,63,.09)}.buy-box .tag{display:inline-block;background:#f7edcf;color:#6b531d;padding:4px 8px;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:2px}.buy-box .price{font-family:Georgia,serif;font-size:3rem;color:var(--navy);line-height:1;margin:16px 0 2px}.buy-box .price small{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:.8rem;color:#64748b;font-weight:500;letter-spacing:0}.buy-box .save{color:#64748b;font-size:.85rem;text-decoration:line-through;margin-left:8px}.buy-box .btn{width:100%;margin-top:18px}.buy-box .fine{font-size:.78rem;color:#64748b;text-align:center;margin:12px 0 0}.buy-box ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px;font-size:.88rem;color:#475569}.buy-box li:before{content:"✓";color:var(--gold-dark);font-weight:700;margin-right:8px}.checkout-note{margin-top:14px;padding:12px;background:#fff7dc;border:1px solid #e6d29c;color:#5f4a19;font-size:.8rem;display:none}.checkout-note.show{display:block}.checkout-note code{background:#f1e6bf;padding:1px 4px;border-radius:2px}
 .faq{max-width:820px}.faq details{border-top:1px solid var(--line);padding:18px 0}.faq details:last-child{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:1.02rem}.faq p{color:#475569;margin:10px 0 0;font-size:.94rem}
+.guide-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}.guide-list li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);padding:16px 20px}.guide-list a{font-weight:700;color:var(--navy);font-size:1.02rem;text-decoration:none}.guide-list a:hover{text-decoration:underline}.guide-list span{display:block;color:var(--muted);font-size:.9rem;margin-top:4px}
 footer{background:var(--navy);color:#cbd7e8;padding:42px 0}.footer-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}.footer-brand{color:#fff;font-family:Georgia,serif;font-size:1.25rem}.footer-brand small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--gold);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;margin-top:6px}.footer-links{display:flex;gap:18px;flex-wrap:wrap;align-items:center}.footer-links a{color:#cbd7e8;font-size:.84rem}.footer-links span{color:#cbd7e8;font-size:.84rem}.footer-fine{width:100%;border-top:1px solid #355071;padding-top:18px;margin-top:8px;font-size:.78rem;color:#9fb1c8}
 @media(max-width:860px){.hero{padding:50px 0 44px}.hero-grid,.product,.buy-wrap{grid-template-columns:1fr;gap:30px}.truth-grid{grid-template-columns:1fr 1fr}.truth-cell:nth-child(2){border-right:0}.truth-cell:nth-child(1),.truth-cell:nth-child(2){border-bottom:1px solid var(--line)}.cards{grid-template-columns:1fr}.split{grid-template-columns:1fr}.nav-link{display:none}.cover-badge{right:10px;bottom:14px}section{padding:52px 0}.preview-grid{grid-template-columns:1fr 1fr}.brand-name small{display:none}}
 @media(max-width:520px){.truth-grid{grid-template-columns:1fr}.truth-cell{border-right:0;border-bottom:1px solid var(--line)}.truth-cell:last-child{border-bottom:0}.hero-actions{align-items:flex-start}.nav{gap:10px}.nav-cta{padding:9px 12px;font-size:.8rem}}
@@ -198,11 +199,16 @@ footer{background:var(--navy);color:#cbd7e8;padding:42px 0}.footer-grid{display:
   <section id="guide">
     <div class="wrap">
       <div class="section-head">
-        <div class="eyebrow">Free guide</div>
-        <h2>Two or more cash advances? Read this before you sign another one.</h2>
-        <p>If you work with a small business carrying stacked merchant cash advances, this plain-English guide explains what the public record shows, what to ask for in writing and where to get free help first.</p>
+        <div class="eyebrow">Free guides</div>
+        <h2>Plain-English guides for small-business funding and records.</h2>
+        <p>If you work with a small business carrying stacked merchant cash advances, these plain-English guides explain what the public record shows, what to ask for in writing and where to get free help first.</p>
       </div>
-      <p style="margin:0"><a class="btn btn-primary" href="affiliate-guide.html">Read the funding guide</a></p>
+      <ul class="guide-list">
+        <li><a href="affiliate-guide.html">Two or more cash advances: what to check before you sign another one</a><span>What the public record shows, what to ask for in writing, and where to get free help before you pay anyone.</span></li>
+        <li><a href="guide-mca.html">What a merchant cash advance really costs</a><span>Daily payments, factor rates, the public Connecticut UCC record, and what to check before you sign.</span></li>
+        <li><a href="guide-stacked-advances.html">What to do when you have more than one advance</a><span>Why a consolidation review comes first, how to read your own filing, and what to ask before you pay for help.</span></li>
+        <li><a href="guide-small-business-filing.html">The first five documents to keep</a><span>The records a small business should keep, how to name them, and the annual rhythm.</span></li>
+      </ul>
     </div>
   </section>
 
@@ -248,7 +254,7 @@ footer{background:var(--navy);color:#cbd7e8;padding:42px 0}.footer-grid{display:
       <a href="#inside">What's inside</a>
       <a href="#buy">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a href="affiliate-guide.html">Funding guide</a>
+      <a href="#guide">Guides</a>
       <a href="terms.html">Terms</a>
       <a href="privacy.html">Privacy</a>
       <a href="affiliate-disclosure.html">Affiliate disclosure</a>
